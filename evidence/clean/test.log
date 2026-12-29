@@ -1,0 +1,37 @@
+﻿node.exe : npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. 
+See `npm help npmrc` for supported config options.
+所在位置 行:1 字符: 1
++ & "E:\nodejs/node.exe" "E:\nodejs/node_modules/npm/bin/npm-cli.js" te ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn Unknow...config options.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+> lapwing-landing@1.0.0 test
+> node scripts/sync-data.mjs && stencil test --spec
+
+[sync] stories=6 (1-10:3, 11-50:2, 51+:1); faqs=4; plans=3; components=4
+[34:17.1]  @stencil/core
+[34:17.8]  v4.45.8
+
+[ WARN  ]  [DEPRECATION] Stencil's integrated testing (the 'test' task,
+           --spec and --e2e flags) is deprecated and will be removed in Stencil
+           v5. Migrate spec tests to @stencil/vitest
+           (https://github.com/stenciljs/vitest) and e2e / browser tests to
+           either @stencil/vitest (https://github.com/stenciljs/vitest) or
+           @stencil/playwright (https://github.com/stenciljs/playwright). See
+           https://github.com/stenciljs/core/issues/6584 for full details.
+
+[34:22.0]  testing spec files
+[34:23.5]  jest args: --spec --max-workers=8
+PASS src/utils/status.spec.ts
+PASS src/components/lp-faq/lp-faq.spec.ts
+PASS src/components/lp-stories/lp-stories.spec.ts
+PASS src/components/lp-status-sim/lp-status-sim.spec.ts
+
+Test Suites: 4 passed, 4 total
+Tests:       13 passed, 13 total
+Snapshots:   0 total
+Time:        17.184 s
+Ran all test suites.
+

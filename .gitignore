@@ -10,7 +10,7 @@ session-id.txt
 HANDOFF.md
 REVIEW.md
 BLOCKER.md
-clean/
+/clean/
 .clean-build/
 .artifacts/
 .clean-logs/
