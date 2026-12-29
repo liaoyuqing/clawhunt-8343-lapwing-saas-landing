@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-29T12:10:20.112Z",
+  "results": [
+    {
+      "id": "V1",
+      "pass": true,
+      "detail": "1440px scrollWidth=1440/1440 vw=1440 overflowing=0 | 820px scrollWidth=820/820 vw=820 overflowing=0 | 390px scrollWidth=390/390 vw=390 overflowing=0"
+    },
+    {
+      "id": "V2",
+      "pass": true,
+      "detail": "1440px checked=173 minRatio=5.47 (span.mock-check ✓) below4.5=0 | 820px checked=173 minRatio=5.47 (span.mock-check ✓) below4.5=0 | 390px checked=172 minRatio=5.47 (span.mock-check ✓) below4.5=0"
+    },
+    {
+      "id": "V3",
+      "pass": true,
+      "detail": "h1Count=1 (故障发生时，让客户先看到你的状态。); headings=23 [h1 h2 h3 h3 h3 h3 h2 h3 h3 h3 h2 h3 h3 h3 h3 h3 h3 h2 h3 h3 h3 h3 h2]; jumps=0"
+    },
+    {
+      "id": "V4",
+      "pass": true,
+      "detail": "pill texts=[Operational, Degraded, Outage]; icons per state=[1,1,1]; distinct icon shapes=3/3"
+    },
+    {
+      "id": "V5",
+      "pass": true,
+      "detail": "1440px tabbable=25, reached=25, Tab presses=35, missing=0, focusRingMissing=0 | 390px tabbable=24, reached=24, Tab presses=26, missing=0, focusRingMissing=0"
+    },
+    {
+      "id": "F1",
+      "pass": true,
+      "detail": "api=Outage -> Major outage / 99.72%; billing=Degraded -> Major outage / 99.65%; all=Operational -> All systems operational / 100.00%; no-reload marker=alive"
+    },
+    {
+      "id": "F2",
+      "pass": true,
+      "detail": "groups=[api:3/operational, dashboard:3/operational, webhooks:3/operational, billing:3/operational] | api ArrowRight->degraded focus=degraded | api ArrowRight->outage focus=outage | api ArrowLeft->degraded focus=degraded | api ArrowLeft->operational focus=operational | dashboard ArrowLeft->outage(wrap) ArrowRight->operational focus synced | webhooks ArrowLeft->outage(wrap) ArrowRight->operational focus synced | billing ArrowLeft->outage(wrap) ArrowRight->operational focus synced"
+    },
+    {
+      "id": "F3",
+      "pass": true,
+      "detail": "initial 显示 6 / 6 cards=6 | chips=[全部 6 / 1–10 人 3 / 11–50 人 2 / 51+ 人 1] | 1-10->显示 3 / 6 cards=3 | 11-50->显示 2 / 6 cards=2 | 51+->显示 1 / 6 cards=1 | all->显示 6 / 6 cards=6"
+    },
+    {
+      "id": "F4",
+      "pass": true,
+      "detail": "triggers=4; initial none open; open#0 expanded=true,false,false,false hidden=false,true,true,true; open#1 closes#0 -> expanded=false,true,false,false hidden=true,false,true,true; re-click#1 -> all closed expanded=false,false,false,false visiblePanels=0"
+    },
+    {
+      "id": "F5",
+      "pass": true,
+      "detail": "sticky navTop=0; scroll highlight: pricing->定价, stories->案例, faq->问答; anchors: hero active=概览 clearance=152px sectionTop=65px; status active=状态 clearance=144px sectionTop=88px; pricing active=定价 clearance=143px sectionTop=88px; stories active=案例 clearance=144px sectionTop=88px; faq active=问答 clearance=143px sectionTop=88px"
+    },
+    {
+      "id": "Q3",
+      "pass": true,
+      "detail": "console errors=0, page errors=0 separate, failed requests counted together; total=0"
+    }
+  ]
+}

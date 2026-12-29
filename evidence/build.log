@@ -1,0 +1,17 @@
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> lapwing-landing@1.0.0 build
+> node scripts/sync-data.mjs && stencil build
+
+[sync] stories=6 (1-10:3, 11-50:2, 51+:1); faqs=4; plans=3; components=4
+[00:07.7]  @stencil/core
+[00:10.6]  v4.45.8
+[00:24.0]  build, lapwing, prod mode, started ...
+[00:24.1]  transpile started ...
+[00:24.9]  transpile finished in 857 ms
+[00:25.2]  generate lazy started ...
+[00:28.4]  generate lazy finished in 3.19 s
+[00:28.4]  copy started ...
+[00:28.4]  copy finished (0 files) in 24 ms
+[00:28.4]  build finished in 4.41 s
+

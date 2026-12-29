@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "task": {
+    "title": "Lapwing SaaS 落地页（Visual Coding · 专家）",
+    "difficulty": "expert",
+    "scene": "SaaS landing page",
+    "type": "B1 Visual Coding"
+  },
+  "referenceDir": "reference",
+  "prepare": [
+    "npm ci",
+    "npm run build"
+  ],
+  "tally": {
+    "visual": 5,
+    "functional": 5,
+    "quantitative": 5,
+    "total": 15
+  },
+  "notes": "运行目录为 lapwing-task/reference/。每条结果为「是」= 命令退出码 0 且输出 [ID] PASS；否则为「否」。Q1/Q2 成功后可直接用日志与产物判读。",
+  "conditions": [
+    {
+      "id": "V1",
+      "category": "visual",
+      "condition": "在 1440×900、820×1180、390×844 三个视口加载并渲染全部区块后，文档与正文均无横向滚动条，且没有任何可见元素超出视口左右边缘。",
+      "command": "node scripts/run-checks.mjs --id V1",
+      "expected": "exit 0; [V1] PASS — 1440px ... overflowing=0 | 820px ... overflowing=0 | 390px ... overflowing=0",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "V2",
+      "category": "visual",
+      "condition": "在三个视口下，每一段可见文本与实际合成背景色的对比度均不低于 4.5:1（逐文本节点计算，不设大字号豁免）。",
+      "command": "node scripts/run-checks.mjs --id V2",
+      "expected": "exit 0; [V2] PASS — ... minRatio>=4.5 ... below4.5=0",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "V3",
+      "category": "visual",
+      "condition": "页面恰有 1 个 h1；按 DOM 顺序的 23 个标题不跳级（相邻标题最多加深一级）。",
+      "command": "node scripts/run-checks.mjs --id V3",
+      "expected": "exit 0; [V3] PASS — h1Count=1 ... headings=23 ... jumps=0",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "V4",
+      "category": "visual",
+      "condition": "状态胶囊在三态下分别显示 Operational / Degraded / Outage 三种文字，且每种状态恰有 1 个图标、三种状态的图标形状互不相同（不只靠颜色）。",
+      "command": "node scripts/run-checks.mjs --id V4",
+      "expected": "exit 0; [V4] PASS — pill texts=[Operational, Degraded, Outage]; icons per state=[1,1,1]; distinct icon shapes=3/3",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "V5",
+      "category": "visual",
+      "condition": "仅用 Tab 键可到达全部可见可聚焦交互控件（含每个单选组当前选中项），且每个获得键盘焦点的控件有可见焦点环（outline 宽度>=2px 或等效 box-shadow）；1440 与 390 两个视口均满足。",
+      "command": "node scripts/run-checks.mjs --id V5",
+      "expected": "exit 0; [V5] PASS — ... tabbable=25, reached=25 ... missing=0, focusRingMissing=0 | 390px tabbable=24, reached=24 ...",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "F1",
+      "category": "functional",
+      "condition": "不刷新页面：API=Outage 时横幅 Major outage、可用率 99.72%；再加 Billing=Degraded 时可用率 99.65% 且横幅 Major outage；全部切回 Operational 时横幅 All systems operational、可用率 100.00%。",
+      "command": "node scripts/run-checks.mjs --id F1",
+      "expected": "exit 0; [F1] PASS — api=Outage -> Major outage / 99.72%; billing=Degraded -> Major outage / 99.65%; all=Operational -> All systems operational / 100.00%; no-reload marker=alive",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "F2",
+      "category": "functional",
+      "condition": "4 个组件各有 3 个 role=radio 且初始每组恰有 1 项 aria-checked=true；←/→ 键按顺序切换（API 组 →→←← 依次为 degraded/outage/degraded/operational；其余三组从 operational 按 ← 循环到 outage、再按 → 回到 operational），焦点随新选中项移动，每组仍恰有 1 项选中。",
+      "command": "node scripts/run-checks.mjs --id F2",
+      "expected": "exit 0; [F2] PASS — groups=[api:3/operational, dashboard:3/operational, webhooks:3/operational, billing:3/operational] | api ArrowRight->degraded ... | 其余三组 wrap ...",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "F3",
+      "category": "functional",
+      "condition": "筛选 chip 文案为 全部 6 / 1–10 人 3 / 11–50 人 2 / 51+ 人 1；默认 6 张卡片与 显示 6 / 6；选择 1–10 人、11–50 人、51+ 人、全部后分别显示 3、2、1、6 张对应规模卡片与 显示 3 / 6 / 显示 2 / 6 / 显示 1 / 6 / 显示 6 / 6，且每次恰有一个 aria-pressed=true 的当前选项。",
+      "command": "node scripts/run-checks.mjs --id F3",
+      "expected": "exit 0; [F3] PASS — initial 显示 6 / 6 cards=6 | chips=[全部 6 / 1–10 人 3 / 11–50 人 2 / 51+ 人 1] | 1-10->显示 3 / 6 cards=3 | 11-50->显示 2 / 6 cards=2 | 51+->显示 1 / 6 cards=1 | all->显示 6 / 6 cards=6",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "F4",
+      "category": "functional",
+      "condition": "FAQ 有 4 个触发按钮且初始全部收起；单开；点另一项时前一项自动收起；再次点击已展开项时收起；aria-expanded 与面板 hidden 状态、实际可见面板数保持同步。",
+      "command": "node scripts/run-checks.mjs --id F4",
+      "expected": "exit 0; [F4] PASS — triggers=4; initial none open; open#0 expanded=true,false,false,false hidden=false,true,true,true; open#1 closes#0 ...; re-click#1 -> all closed ... visiblePanels=0",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "F5",
+      "category": "functional",
+      "condition": "顶栏粘性（滚动后 navTop=0）；滚动到定价/案例/问答时 aria-current=location 分别落在对应导航项；点击概览/状态/定价/案例/问答 5 个锚点后 hash 正确、高亮正确、目标标题顶部不低于导航底部。",
+      "command": "node scripts/run-checks.mjs --id F5",
+      "expected": "exit 0; [F5] PASS — sticky navTop=0; scroll highlight: pricing->定价, stories->案例, faq->问答; anchors: hero ... clearance>=0 ... faq ...",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "Q1",
+      "category": "quantitative",
+      "condition": "npm run build 退出码 0，日志出现 build finished，且产物 www/index.html 存在。",
+      "command": "npm run build && node -e \"console.log(require('node:fs').existsSync('www/index.html'))\"",
+      "expected": "exit 0; build log contains 'build finished'; exists check prints true",
+      "evidence": "evidence/build.log"
+    },
+    {
+      "id": "Q2",
+      "category": "quantitative",
+      "condition": "npm test 退出码 0；Stencil spec 全部通过（4 套件、13 用例）；status.spec.ts 覆盖 100.00%、99.93%、99.72%、99.65%、98.89% 五个断言。",
+      "command": "npm test",
+      "expected": "exit 0; Test Suites: 4 passed, 4 total; Tests: 13 passed, 13 total",
+      "evidence": "evidence/test.log"
+    },
+    {
+      "id": "Q3",
+      "category": "quantitative",
+      "condition": "加载、全页滚动并操作筛选 chip、FAQ 首项与 API→Outage 期间，console.error=0、未捕获异常=0、失败请求=0。",
+      "command": "node scripts/run-checks.mjs --id Q3",
+      "expected": "exit 0; [Q3] PASS — console errors=0, page errors=0 separate, failed requests counted together; total=0",
+      "evidence": "evidence/browser-checks.log"
+    },
+    {
+      "id": "Q4",
+      "category": "quantitative",
+      "condition": "Lighthouse 13（Performance，移动仿真 390×844、DPR 1.75、simulated throttling）对构建产物实测：Performance >= 90、LCP < 2.5s、CLS < 0.1。",
+      "command": "node scripts/perf-check.mjs",
+      "expected": "exit 0; [Q4] PASS — Lighthouse performance=<score>/100 (>=90), LCP=<s>s (<2.5s), CLS=<v> (<0.1)",
+      "evidence": "evidence/perf-summary.json"
+    },
+    {
+      "id": "Q5",
+      "category": "quantitative",
+      "condition": "www/build/ 下全部 JS 的 gzip 体积合计 <= 80 KB（81920 字节），且不含 React/Vue/Svelte/Solid/Lit/Preact/Alpine/Mithril/Angular/Qwik/Ember/Aurelia/Backbone/Hyperapp/htmx 运行时特征；运行时依赖仅 @stencil/core。",
+      "command": "node scripts/bundle-budget.mjs",
+      "expected": "exit 0; [Q5] PASS — JS gzip total=20.32 KB (<= 80 KB) ... banned runtime hits=0; runtime deps=[@stencil/core]",
+      "evidence": "evidence/bundle-budget.log"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+[Q5] PASS — JS gzip total=20.32 KB (<= 80 KB) across 6 file(s) [index.esm.js:0.02KB, lapwing.esm.js:0.28KB, lapwing.js:1.76KB, p-45009fe8.entry.js:11.71KB, p-B2ai0URQ.js:6.51KB, p-DQuL1Twl.js:0.05KB]; raw=51.20 KB; banned runtime hits=0; runtime deps=[@stencil/core]

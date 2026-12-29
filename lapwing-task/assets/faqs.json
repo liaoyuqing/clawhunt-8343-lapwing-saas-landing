@@ -1,0 +1,22 @@
+[
+  {
+    "id": "detect",
+    "question": "Lapwing 如何检测故障？",
+    "answer": "Lapwing 通过 HTTP 探针与 Webhook 心跳检查你的服务。连续两次检查失败后，组件会自动切换为 Degraded 或 Outage，并触发通知。"
+  },
+  {
+    "id": "uptime",
+    "question": "30 天可用率是怎么计算的？",
+    "answer": "以 30 天共 43,200 分钟为基数，每次 Degraded 计 30 分钟影响、每次 Outage 计 120 分钟影响。可用率 =（43,200 − 影响分钟）÷ 43,200 × 100%，结果保留两位小数。"
+  },
+  {
+    "id": "domain",
+    "question": "可以自定义状态页的域名和品牌吗？",
+    "answer": "Team 及以上套餐支持自定义域名、品牌色与 Logo；Free 套餐使用 Lapwing 提供的子域名。所有套餐都不显示 Lapwing 的广告。"
+  },
+  {
+    "id": "notify",
+    "question": "如何通知订阅者？",
+    "answer": "Free 与 Team 支持邮件通知，Team 额外支持 Webhook；Business 还可以发送 SMS。订阅者可以按组件选择只接收自己关心的通知。"
+  }
+]

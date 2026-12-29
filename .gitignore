@@ -1,0 +1,16 @@
+node_modules/
+lapwing-task/reference/node_modules/
+lapwing-task/reference/.stencil/
+lapwing-task/reference/www/
+lapwing-task/reference/dist/
+lapwing-task/reference/src/data/
+lapwing-task/reference/.lh/
+REQUIREMENT.md
+session-id.txt
+HANDOFF.md
+REVIEW.md
+BLOCKER.md
+clean/
+.clean-build/
+.artifacts/
+.clean-logs/

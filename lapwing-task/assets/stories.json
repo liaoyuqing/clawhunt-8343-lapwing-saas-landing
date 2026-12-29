@@ -1,0 +1,68 @@
+[
+  {
+    "id": "mishu",
+    "company": "米穗记账",
+    "size": "1-10",
+    "sizeLabel": "1–10 人",
+    "industry": "财税 SaaS",
+    "quote": "以前每次发布都要在群里挨个回复「是不是挂了」。现在把 Lapwing 状态页链接发出去，客户自己就能看到进度。",
+    "metricValue": "-68%",
+    "metricLabel": "重复咨询量",
+    "role": "联合创始人（运营）"
+  },
+  {
+    "id": "yunqu",
+    "company": "云雀设计",
+    "size": "1-10",
+    "sizeLabel": "1–10 人",
+    "industry": "创意协作",
+    "quote": "我们只有两个人负责运维。状态页上线当天，支持邮件少了一半，团队终于能把时间花在修复上。",
+    "metricValue": "-52%",
+    "metricLabel": "支持邮件量",
+    "role": "技术负责人"
+  },
+  {
+    "id": "qingning",
+    "company": "青柠课堂",
+    "size": "1-10",
+    "sizeLabel": "1–10 人",
+    "industry": "在线教育",
+    "quote": "周末直播课最怕网络抖动。家长看到「Degraded performance」而不是一片空白，投诉明显少了。",
+    "metricValue": "4.8/5",
+    "metricLabel": "家长满意度",
+    "role": "运营负责人"
+  },
+  {
+    "id": "beiyu",
+    "company": "北屿物流",
+    "size": "11-50",
+    "sizeLabel": "11–50 人",
+    "industry": "跨境物流",
+    "quote": "大促期间 API 延迟飙升，Lapwing 的 Webhook 通知让我们的客户经理比客户更早知道情况。",
+    "metricValue": "3 分钟",
+    "metricLabel": "平均首次通报时间",
+    "role": "平台经理"
+  },
+  {
+    "id": "lishi",
+    "company": "砾石支付",
+    "size": "11-50",
+    "sizeLabel": "11–50 人",
+    "industry": "支付科技",
+    "quote": "把 30 天可用率贴在官网上之后，续约谈判顺畅了很多。数字透明，信任也就建立了。",
+    "metricValue": "+12%",
+    "metricLabel": "续约率",
+    "role": "客户成功负责人"
+  },
+  {
+    "id": "songguo",
+    "company": "松果健康",
+    "size": "51+",
+    "sizeLabel": "51+ 人",
+    "industry": "数字健康",
+    "quote": "合规团队要求每一次故障都有公开记录。Lapwing 的事件历史帮我们通过了两轮供应商审计。",
+    "metricValue": "2 轮",
+    "metricLabel": "供应商审计通过",
+    "role": "基础设施总监"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "windowDays": 30,
+  "windowMinutes": 43200,
+  "impactMinutes": {
+    "operational": 0,
+    "degraded": 30,
+    "outage": 120
+  },
+  "statusLabels": {
+    "operational": "Operational",
+    "degraded": "Degraded",
+    "outage": "Outage"
+  },
+  "overallLabels": {
+    "operational": "All systems operational",
+    "degraded": "Degraded performance",
+    "outage": "Major outage"
+  },
+  "aggregation": "overall = worst individual state; uptime = round(((43200 - sum(impactMinutes)) / 43200) * 100, 2)",
+  "components": [
+    {
+      "id": "api",
+      "name": "API",
+      "defaultState": "operational"
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "defaultState": "operational"
+    },
+    {
+      "id": "webhooks",
+      "name": "Webhooks",
+      "defaultState": "operational"
+    },
+    {
+      "id": "billing",
+      "name": "Billing",
+      "defaultState": "operational"
+    }
+  ]
+}

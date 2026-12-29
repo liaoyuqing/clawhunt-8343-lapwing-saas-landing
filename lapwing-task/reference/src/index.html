@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lapwing — 状态页与故障通报 | SaaS 落地页示例</title>
+  <meta name="description" content="Lapwing 是面向小型 SaaS 团队的状态页与故障通报工具。本页面为 Visual Coding 任务包中的参考成品（虚构示例品牌）。" />
+  <meta name="theme-color" content="#0B1B2B" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D4ED8'/%3E%3Cpath d='M7 20c5-1 9-4 12-9l6-3-3 8c-2 5-6 8-12 8' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/build/lapwing.css" />
+  <style>
+    lp-nav, lp-hero, lp-status-sim, lp-pricing, lp-stories, lp-faq { display: block; }
+    /* Hide hydrated markup until every component has rendered so the first visible frame is the final layout. */
+    html:not(.lp-ready) main,
+    html:not(.lp-ready) footer { visibility: hidden; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <lp-nav></lp-nav>
+  <main id="main" tabindex="-1">
+    <lp-hero></lp-hero>
+    <lp-status-sim></lp-status-sim>
+    <lp-pricing></lp-pricing>
+    <lp-stories></lp-stories>
+    <lp-faq></lp-faq>
+    <section id="cta" class="cta-section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel on-dark">
+          <p class="eyebrow eyebrow-dark">开始使用</p>
+          <h2 id="cta-title">准备好把故障沟通变简单了吗？</h2>
+          <p>免费创建你的第一个状态页，五分钟内发布。无需信用卡。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pricing">免费开始</a>
+            <a class="btn btn-ghost-dark" href="#faq">查看常见问题</a>
+          </div>
+          <p class="cta-note">Lapwing 为虚构示例品牌；本页面仅用于 Visual Coding 任务与评测。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#hero" aria-label="Lapwing 首页">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1D4ED8" />
+          <path d="M7 20c5-1 9-4 12-9l6-3-3 8c-2 5-6 8-12 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M11 22c4 0 8-2 10-6" fill="none" stroke="#FBBF24" stroke-width="2.4" stroke-linecap="round" />
+        </svg>
+        <span>Lapwing · 状态页与故障通报</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="#hero">概览</a></li>
+        <li><a href="#status">状态</a></li>
+        <li><a href="#pricing">定价</a></li>
+        <li><a href="#stories">案例</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+      <p class="footer-meta">© 2026 Lapwing · 虚构示例品牌，仅用于 Visual Coding 任务与评测。</p>
+    </div>
+  </footer>
+  <script type="module" src="/build/lapwing.esm.js"></script>
+  <script nomodule src="/build/lapwing.js"></script>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var tags = ['lp-nav', 'lp-hero', 'lp-status-sim', 'lp-pricing', 'lp-stories', 'lp-faq'];
+      var done = false;
+      function ready() {
+        if (done) return;
+        done = true;
+        root.classList.add('lp-ready');
+      }
+      function hydrated() {
+        return tags.every(function (tag) {
+          var el = document.querySelector(tag);
+          return !!el && el.classList.contains('hydrated');
+        });
+      }
+      window.addEventListener('appload', ready);
+      var tries = 0;
+      var timer = window.setInterval(function () {
+        tries += 1;
+        if (hydrated() || tries > 100) {
+          window.clearInterval(timer);
+          ready();
+        }
+      }, 40);
+      window.addEventListener('load', function () { window.setTimeout(ready, 2500); });
+    })();
+  </script>
+</body>
+</html>

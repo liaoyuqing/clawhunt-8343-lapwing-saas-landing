@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-12-29T12:02:42.281Z",
+  "lighthouseVersion": "13.9.1",
+  "formFactor": "mobile",
+  "screenEmulation": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 1.75,
+    "mobile": true
+  },
+  "throttlingMethod": "simulate",
+  "checks": [
+    {
+      "id": "performance",
+      "value": 98,
+      "unit": "/100",
+      "rule": ">= 90",
+      "pass": true
+    },
+    {
+      "id": "lcpMs",
+      "value": 753,
+      "unit": "ms",
+      "rule": "< 2500",
+      "pass": true
+    },
+    {
+      "id": "cls",
+      "value": 0,
+      "unit": "",
+      "rule": "< 0.1",
+      "pass": true
+    }
+  ],
+  "context": {
+    "fcpMs": 753,
+    "tbtMs": 162,
+    "lcpMs": 753,
+    "cls": 0
+  }
+}

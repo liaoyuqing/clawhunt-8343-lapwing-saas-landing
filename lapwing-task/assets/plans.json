@@ -1,0 +1,56 @@
+[
+  {
+    "id": "free",
+    "name": "Free",
+    "price": 0,
+    "currency": "GBP",
+    "period": "月",
+    "description": "适合刚上线的小团队",
+    "featured": false,
+    "features": [
+      "1 个状态页",
+      "4 个组件",
+      "50 位邮件订阅者",
+      "7 天事件历史",
+      "Lapwing 子域名"
+    ],
+    "ctaLabel": "免费开始"
+  },
+  {
+    "id": "team",
+    "name": "Team",
+    "price": 29,
+    "currency": "GBP",
+    "period": "月",
+    "description": "适合正在扩张的产品团队",
+    "featured": true,
+    "badge": "最受欢迎",
+    "features": [
+      "5 个状态页",
+      "2,000 位邮件订阅者",
+      "90 天事件历史",
+      "自定义域名与品牌",
+      "邮件 + Webhook 通知",
+      "5 个团队席位"
+    ],
+    "ctaLabel": "选择 Team"
+  },
+  {
+    "id": "business",
+    "name": "Business",
+    "price": 79,
+    "currency": "GBP",
+    "period": "月",
+    "description": "适合有 SLA 要求的企业",
+    "featured": false,
+    "features": [
+      "不限状态页与组件",
+      "25,000 位邮件订阅者",
+      "1 年事件历史",
+      "邮件 + Webhook + SMS 通知",
+      "不限团队席位",
+      "工作日 4 小时支持"
+    ],
+    "ctaLabel": "选择 Business"
+  }
+]

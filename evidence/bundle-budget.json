@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-12-29T12:01:10.579Z",
+  "budgetBytes": 81920,
+  "files": [
+    {
+      "file": "index.esm.js",
+      "rawBytes": 0,
+      "gzipBytes": 20
+    },
+    {
+      "file": "lapwing.esm.js",
+      "rawBytes": 416,
+      "gzipBytes": 288
+    },
+    {
+      "file": "lapwing.js",
+      "rawBytes": 5305,
+      "gzipBytes": 1798
+    },
+    {
+      "file": "p-45009fe8.entry.js",
+      "rawBytes": 31537,
+      "gzipBytes": 11988
+    },
+    {
+      "file": "p-B2ai0URQ.js",
+      "rawBytes": 15138,
+      "gzipBytes": 6667
+    },
+    {
+      "file": "p-DQuL1Twl.js",
+      "rawBytes": 29,
+      "gzipBytes": 49
+    }
+  ],
+  "totalRawBytes": 52425,
+  "totalGzipBytes": 20810,
+  "totalGzipKB": 20.32,
+  "bannedRuntimeHits": [],
+  "runtimeDependencies": [
+    "@stencil/core"
+  ],
+  "pass": true
+}

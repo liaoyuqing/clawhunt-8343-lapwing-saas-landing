@@ -1,0 +1,80 @@
+{
+  "brand": {
+    "name": "Lapwing",
+    "tagline": "状态页与故障通报"
+  },
+  "colors": {
+    "ink": "#0B1B2B",
+    "text": "#1E293B",
+    "textMuted": "#475569",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F5F7FA",
+    "border": "#D7DEE8",
+    "brand": "#1D4ED8",
+    "brandDark": "#1E3A8A",
+    "onDark": "#F8FAFC",
+    "onDarkMuted": "#CBD5E1",
+    "focusLight": "#1D4ED8",
+    "focusDark": "#FBBF24",
+    "status": {
+      "operational": {
+        "text": "#065F46",
+        "bg": "#E7F6F0",
+        "solid": "#0F766E"
+      },
+      "degraded": {
+        "text": "#92400E",
+        "bg": "#FEF3C7",
+        "solid": "#B45309"
+      },
+      "outage": {
+        "text": "#991B1B",
+        "bg": "#FEE2E2",
+        "solid": "#B91C1C"
+      }
+    }
+  },
+  "typography": {
+    "fontSans": "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', Roboto, 'Helvetica Neue', Arial, sans-serif",
+    "fontMono": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+    "scale": {
+      "h1": "clamp(2rem, 5.2vw, 3.5rem)",
+      "h2": "clamp(1.6rem, 2.8vw, 2.25rem)",
+      "h3": "1.125rem",
+      "body": "1rem",
+      "small": "0.875rem"
+    }
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "sectionY": "clamp(56px, 7vw, 88px)"
+  },
+  "radius": {
+    "sm": "8px",
+    "md": "12px",
+    "lg": "20px",
+    "pill": "999px"
+  },
+  "layout": {
+    "contentMax": "1120px",
+    "gutter": "20px",
+    "navHeight": "64px",
+    "anchorOffset": "88px",
+    "breakpoints": {
+      "mobile": "640px",
+      "tablet": "900px"
+    }
+  },
+  "shadow": {
+    "card": "0 8px 24px rgba(11, 27, 43, 0.08)",
+    "cardHover": "0 12px 32px rgba(11, 27, 43, 0.12)"
+  },
+  "motion": {
+    "fast": "160ms ease",
+    "reducedMotion": "disable smooth scrolling and transitions"
+  }
+}
