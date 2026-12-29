@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:02:42.281Z",
+  "generatedAt": "2026-12-29T16:58:16.406Z",
   "lighthouseVersion": "13.9.1",
   "formFactor": "mobile",
   "screenEmulation": {
@@ -12,14 +12,14 @@
   "checks": [
     {
       "id": "performance",
-      "value": 98,
+      "value": 100,
       "unit": "/100",
       "rule": ">= 90",
       "pass": true
     },
     {
       "id": "lcpMs",
-      "value": 753,
+      "value": 810,
       "unit": "ms",
       "rule": "< 2500",
       "pass": true
@@ -33,9 +33,9 @@
     }
   ],
   "context": {
-    "fcpMs": 753,
-    "tbtMs": 162,
-    "lcpMs": 753,
+    "fcpMs": 810,
+    "tbtMs": 76,
+    "lcpMs": 810,
     "cls": 0
   }
 }

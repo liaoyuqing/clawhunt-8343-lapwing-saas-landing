@@ -2,7 +2,7 @@
 [V2] PASS — 1440px checked=173 minRatio=5.47 (span.mock-check ✓) below4.5=0 | 820px checked=173 minRatio=5.47 (span.mock-check ✓) below4.5=0 | 390px checked=172 minRatio=5.47 (span.mock-check ✓) below4.5=0
 [V3] PASS — h1Count=1 (故障发生时，让客户先看到你的状态。); headings=23 [h1 h2 h3 h3 h3 h3 h2 h3 h3 h3 h2 h3 h3 h3 h3 h3 h3 h2 h3 h3 h3 h3 h2]; jumps=0
 [V4] PASS — pill texts=[Operational, Degraded, Outage]; icons per state=[1,1,1]; distinct icon shapes=3/3
-[V5] PASS — 1440px tabbable=25, reached=25, Tab presses=35, missing=0, focusRingMissing=0 | 390px tabbable=24, reached=24, Tab presses=26, missing=0, focusRingMissing=0
+[V5] PASS — 1440px tabbable=25, reached=25, Tab presses=29, missing=0, focusRingMissing=0 | 390px tabbable=24, reached=24, Tab presses=26, missing=0, focusRingMissing=0
 [F1] PASS — api=Outage -> Major outage / 99.72%; billing=Degraded -> Major outage / 99.65%; all=Operational -> All systems operational / 100.00%; no-reload marker=alive
 [F2] PASS — groups=[api:3/operational, dashboard:3/operational, webhooks:3/operational, billing:3/operational] | api ArrowRight->degraded focus=degraded | api ArrowRight->outage focus=outage | api ArrowLeft->degraded focus=degraded | api ArrowLeft->operational focus=operational | dashboard ArrowLeft->outage(wrap) ArrowRight->operational focus synced | webhooks ArrowLeft->outage(wrap) ArrowRight->operational focus synced | billing ArrowLeft->outage(wrap) ArrowRight->operational focus synced
 [F3] PASS — initial 显示 6 / 6 cards=6 | chips=[全部 6 / 1–10 人 3 / 11–50 人 2 / 51+ 人 1] | 1-10->显示 3 / 6 cards=3 | 11-50->显示 2 / 6 cards=2 | 51+->显示 1 / 6 cards=1 | all->显示 6 / 6 cards=6

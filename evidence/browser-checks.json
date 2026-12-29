@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:10:20.112Z",
+  "generatedAt": "2026-12-29T16:58:04.306Z",
   "results": [
     {
       "id": "V1",
@@ -24,7 +24,7 @@
     {
       "id": "V5",
       "pass": true,
-      "detail": "1440px tabbable=25, reached=25, Tab presses=35, missing=0, focusRingMissing=0 | 390px tabbable=24, reached=24, Tab presses=26, missing=0, focusRingMissing=0"
+      "detail": "1440px tabbable=25, reached=25, Tab presses=29, missing=0, focusRingMissing=0 | 390px tabbable=24, reached=24, Tab presses=26, missing=0, focusRingMissing=0"
     },
     {
       "id": "F1",
