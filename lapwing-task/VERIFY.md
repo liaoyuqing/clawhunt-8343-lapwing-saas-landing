@@ -106,13 +106,13 @@ SUMMARY 11/11 browser checks passed
 ```
 > node scripts/perf-check.mjs
 
-[Q4] PASS — Lighthouse performance=99/100 (>=90), LCP=0.81s (<2.5s), CLS=0.0000 (<0.1), TBT=102ms, FCP=0.81s (Lighthouse 13.9.1, mobile, simulated throttling)
+[Q4] PASS — Lighthouse performance=100/100 (>=90), LCP=0.81s (<2.5s), CLS=0.0000 (<0.1), TBT=76ms, FCP=0.81s (Lighthouse 13.9.1, mobile, simulated throttling)
 PERF_EXIT=0
 ```
 
 配置：Lighthouse 13.9.1，Performance 类别，`formFactor=mobile`，屏幕仿真 390×844、DPR 1.75，`throttlingMethod=simulate`。机器可读结果见 `evidence/perf-summary.json`。
 
-同一命令在开发机上的多次观测：98 / 94 / 91 / 82 / 71 / 62（早期版本未做首帧门控与 `content-visibility` 时波动明显，且 CLS 达 1.0）。当前版本加入「组件水合完成前隐藏 `main`/`footer`」与 `content-visibility: auto` + 按断点标定的 `contain-intrinsic-size` 后，重复观测为 98、94、99，CLS 稳定为 0.0000。Lighthouse 为模拟节流，分数随机器负载有波动，判定以当次命令输出为准。
+同一命令在开发机上的多次观测：98 / 94 / 91 / 82 / 71 / 62（早期版本未做首帧门控与 `content-visibility` 时波动明显，且 CLS 达 1.0）。当前版本加入「组件水合完成前隐藏 `main`/`footer`」与 `content-visibility: auto` + 按断点标定的 `contain-intrinsic-size` 后，重复观测为 98、94、99、100，CLS 稳定为 0.0000。Lighthouse 为模拟节流，分数随机器负载有波动，判定以当次命令输出为准。
 
 ## 7. 体积预算（Q5）
 
